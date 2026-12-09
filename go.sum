@@ -14,6 +14,8 @@ github.com/mattn/go-isatty v0.0.20 h1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWE
 github.com/mattn/go-isatty v0.0.20/go.mod h1:W+V8PltTTMOvKvAeJH7IuucS94S2C6jfK/D7dTCTo3Y=
 github.com/meysam81/x/logging v0.0.0-20260914104220-b9e8862c3944 h1:WGpXKXs/dbUKOeEJklKq8iFYb4HOBuJVv3jJOmonRJ8=
 github.com/meysam81/x/logging v0.0.0-20260914104220-b9e8862c3944/go.mod h1:IQhI/oS327Dq2f+4LnTFO8GwmmlaalLCOXCPK7JS5LM=
+github.com/meysam81/x/logging v0.0.0-20261115024058-a0351a7cb58b h1:tncMgLtdgjx69NOyz6kGzNsl+TciJErAd/xcVrfROJY=
+github.com/meysam81/x/logging v0.0.0-20261115024058-a0351a7cb58b/go.mod h1:IQhI/oS327Dq2f+4LnTFO8GwmmlaalLCOXCPK7JS5LM=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
 github.com/pkg/errors v0.9.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
 github.com/rs/zerolog v1.35.1 h1:m7xQeoiLIiV0BCEY4Hs+j2NG4Gp2o2KPKmhnnLiazKI=
