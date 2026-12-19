@@ -1,4 +1,4 @@
-FROM oven/bun:1@sha256:3aa040e5445efa09d75bb428a64ba50db13e2b3ac9b6b0c7f145615f62b2ee18 AS builder
+FROM oven/bun:1@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS builder
 
 ARG VERSION
 ARG COMMIT
@@ -12,7 +12,7 @@ ENV APP_VERSION=${VERSION} \
 RUN bun install --frozen-lockfile && \
     bun run build
 
-FROM ghcr.io/static-web-server/static-web-server:2@sha256:ccf2d666ffe5f8ef2ec96bc40f07757605998c04b78f7d8fdb98a584dd4f5717 AS runner
+FROM ghcr.io/static-web-server/static-web-server:2@sha256:9816c7236b4ff2b591f0866870943efd56887803bf6fd4e7d7195790933b58d9 AS runner
 
 ENV SERVER_COMPRESSION_LEVEL=fastest \
     SERVER_FALLBACK_PAGE=index.html \
